@@ -3,6 +3,7 @@ In this App I added:
 * Draggable elements: http://mzabriskie.github.io/react-draggable/example/
 
 Basic example:
+<pre>
 <div className={styles.root}>
 			<Grid container>
 				<Draggable>
@@ -31,3 +32,4 @@ Basic example:
 				</Draggable>
 			</Grid>
 		</div>
+</pre>
